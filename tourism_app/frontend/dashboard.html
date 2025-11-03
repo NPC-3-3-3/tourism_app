@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌌 Tourism Analytics Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(circle at center, #050505, #000);
+      color: #e0e0e0;
+      font-family: 'Orbitron', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Header / Navigation */
+    .navbar {
+      background: rgba(0, 0, 0, 0.85);
+      box-shadow: 0 0 20px #00fff6;
+      border-bottom: 2px solid #00fff6;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar-brand {
+      color: #00fff6 !important;
+      font-weight: bold;
+      text-shadow: 0 0 15px #00fff6;
+    }
+
+    .nav-link {
+      color: #00fff6 !important;
+      margin-right: 20px;
+      transition: 0.3s;
+      text-shadow: 0 0 5px #00fff6;
+    }
+
+    .nav-link:hover {
+      text-shadow: 0 0 20px #00fff6;
+      color: #fff !important;
+      transform: scale(1.1);
+    }
+
+    h1.neon-text {
+      color: #00fff6;
+      text-shadow: 0 0 25px #00fff6, 0 0 50px #00fff6;
+      font-size: 2.8rem;
+      margin: 40px 0 20px;
+    }
+
+    h3.neon-text {
+      color: #00fff6;
+      text-shadow: 0 0 15px #00fff6, 0 0 30px #00fff6;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      max-width: 98%;
+      margin-top: 40px;
+    }
+
+    .container-box {
+      background: rgba(0, 0, 0, 0.9);
+      border: 2px solid #00fff6;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 0 40px #00fff6;
+      margin-bottom: 50px;
+      transition: 0.3s;
+    }
+
+    .container-box:hover {
+      transform: scale(1.01);
+      box-shadow: 0 0 60px #00fff6;
+    }
+
+    iframe {
+      width: 100%;
+      height: 88vh; /* Fit full screen height */
+      border: none;
+      border-radius: 15px;
+    }
+
+    footer {
+      text-align: center;
+      color: #888;
+      padding: 15px 0;
+      border-top: 1px solid #00fff6;
+      margin-top: 30px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="/dashboard">🛰 Tourism Analytics</a>
+      <div class="d-flex ms-auto">
+        <a href="/travel_data" class="nav-link">📊 Travel Data</a>
+        <a href="/logout" class="nav-link">🚪 Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="text-center">
+    <h1 class="neon-text">🌍  Tourism Analytics Dashboard</h1>
+  </div>
+
+  <div class="container">
+
+    <div class="container-box mb-5">
+      <h3 class="neon-text text-center">🧭 Dashboard 1 — Tourism Metrics Overview</h3>
+      <iframe src="https://public.tableau.com/views/Book2_17620948752340/TouristAttractionInsightsDashboard?:showVizHome=no&embed=true"
+              allowfullscreen></iframe>
+    </div>
+
+    <div class="container-box mb-5">
+      <h3 class="neon-text text-center">🏙️ Dashboard 2 — Visitor Analysis</h3>
+      <iframe src="https://public.tableau.com/views/Book4_17621196465880/Dashboard2?:showVizHome=no&embed=true"
+              allowfullscreen></iframe>
+    </div>
+
+    <div class="container-box">
+      <h3 class="neon-text text-center">👥 Dashboard 3 — City Insights</h3>
+      <iframe src="https://public.tableau.com/views/Book3_17620953068310/CityInsightsOverview?:showVizHome=no&embed=true"
+              allowfullscreen></iframe>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Tourism Analytics | Designed with 💠 futuristic UI</p>
+  </footer>
+
+</body>
+</html>

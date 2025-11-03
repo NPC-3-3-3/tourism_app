@@ -1,0 +1,67 @@
+/* static/style.css */
+
+body {
+  background: radial-gradient(circle at top, #0a0a0a, #000);
+  color: #e0e0e0;
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.neon-text {
+  color: #00fff6;
+  text-shadow: 0 0 10px #00fff6, 0 0 20px #00fff6, 0 0 30px #00fff6;
+}
+
+.container-box {
+  background: rgba(15, 15, 15, 0.9);
+  border: 2px solid #00fff6;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 30px #00fff6;
+  transition: 0.4s;
+}
+
+.container-box:hover {
+  box-shadow: 0 0 60px #00fff6;
+}
+
+button, .btn {
+  background: linear-gradient(90deg, #00fff6, #007bff);
+  border: none;
+  border-radius: 12px;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background: linear-gradient(90deg, #007bff, #00fff6);
+  box-shadow: 0 0 20px #00fff6;
+}
+
+input {
+  background: #111;
+  border: 1px solid #00fff6;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+iframe {
+  border-radius: 15px;
+  border: 2px solid #00fff6;
+  box-shadow: 0 0 25px #00fff6;
+  transition: 0.3s;
+}
+
+iframe:hover {
+  box-shadow: 0 0 50px #00fff6;
+}
+
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
